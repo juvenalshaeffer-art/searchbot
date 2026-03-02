@@ -1,0 +1,29 @@
+# Секреты
+.env
+*.secret
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Логи и загрузки
+logs/
+downloads/
+*.log
+
+# Qdrant storage
+qdrant_storage/
+
+# macOS
+.DS_Store
+# Мониторинг
+monitor.sh
+.launchd/
+logs/.restart_count
+*.log
